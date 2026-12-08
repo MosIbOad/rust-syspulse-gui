@@ -1,0 +1,16 @@
+[package]
+name = "rust-syspulse-gui"
+version = "0.1.0"
+edition = "2024"
+description = "Lightweight Native System, Process & Network Port Monitor in Pure Rust"
+license = "MIT"
+
+[dependencies]
+eframe = "0.31"
+sysinfo = "0.33"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
